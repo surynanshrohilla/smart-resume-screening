@@ -1,4 +1,4 @@
-# AI-powered Resume Screening and Ranking System: Streamline Your Hiring Process
+#         AI-powered Resume Screening and Ranking System
 A web-based application that leverages AI to screen and rank resumes based on job descriptions, making your hiring process efficient and effective.
 
 # 🚀 Features
