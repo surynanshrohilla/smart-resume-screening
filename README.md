@@ -16,7 +16,7 @@ A web-based application that leverages AI to screen and rank resumes based on jo
 
 # 📂 Directory Structure
 ```
-github.com/codewithshek/AI-powered-Resume-Screening-and-Ranking-System/
+github.com/suryanshrohilla/smart-resume-screeing/
 ├── Readme.md
 ├── AI-powered-Resume-Screening-and-Ranking-System-PPT.pdf
 └── Main.py
@@ -25,7 +25,7 @@ github.com/codewithshek/AI-powered-Resume-Screening-and-Ranking-System/
 
 1. Clone the Repository
 ```
-git clone https://github.com/codewithshek/AI-powered-Resume-Screening-and-Ranking-System.git
+git clone https://github.com/suryanshrohilla/smart-resume-screening.git
 cd AI-powered-Resume-Screening-and-Ranking-System
 ```
 2. Install Dependencies
